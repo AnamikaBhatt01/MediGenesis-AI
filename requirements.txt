@@ -1,0 +1,17 @@
+streamlit
+langgraph
+langchain-core
+langchain-groq
+groq
+requests
+pandas
+numpy
+networkx
+sentence-transformers
+faiss-cpu
+pymupdf
+pydantic
+python-dotenv
+plotly
+pyvis
+pytest

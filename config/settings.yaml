@@ -1,0 +1,22 @@
+project:
+  name: MediGenesis AI
+  version: 0.1.0
+
+retrieval:
+  provider: europe_pmc
+  max_results: 10
+  timeout_seconds: 20
+
+rag:
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  top_k: 5
+
+knowledge_graph:
+  backend: networkx
+
+agents:
+  max_retries: 2
+
+safety:
+  require_evidence: true
+  prohibit_unsupported_medical_claims: true
